@@ -1,6 +1,6 @@
 # Data
 
-The code reads and writes everything under one root folder with two subfolders, `Data/` and `Results/`. This page lists the public sources to download, the derived files published on Zenodo, and where each file goes. The licences are in `../DATA_LICENSE.md`.
+The code reads and writes everything under one root folder with two subfolders, `Data/` and `Results/`. 
 
 ## 1. Public sources (download from the publisher)
 
