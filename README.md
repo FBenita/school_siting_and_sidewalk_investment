@@ -1,10 +1,8 @@
 # Coordinating school siting and sidewalk investment for walking access in four Mexican metropolitan areas
 
-Code for the paper of the same title by Francisco Benita (Tecnológico de Monterrey), submitted to *Computers, Environment and Urban Systems*.
 
 The study asks how many children aged 6 to 11 can be brought within a 15-minute walk of a public primary school when a city builds new schools, new sidewalk, or both under one budget. It covers four metropolitan areas: Zacatecas-Guadalupe, Oaxaca, Mérida and Monterrey. Walking routes count only along streets with a sidewalk, as recorded by the 2020 census street audit, or along streets the audit did not cover. The joint plan is compared with independent, sequential and single-budget plans. The code also measures who gains by urban marginalisation, the cost of an equity floor for the most marginalised children, and how robust the plans are to errors in the sidewalk audit.
 
-This repository holds the code. Inputs, intermediate files and results are in the Zenodo deposit: [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX).
 
 ## Repository layout
 
@@ -20,7 +18,7 @@ RESULTS.md   where each result referred to in the paper can be found
 `data/README.md` lists every source with its URL and licence, and the folder layout. In brief:
 
 - Public sources, downloaded from INEGI, CONAPO and OpenStreetMap (links only): census blocks and population 2020, Marco Geoestadístico 2020, the census street audit (Características del Entorno Urbano 2020), the business directory DENUE (November 2020), the Mexican elevation continuum CEM 4.0, and the urban marginalisation index 2020.
-- Derived inputs that cannot be downloaded again in the same form, on Zenodo: the walking networks, the metropolitan boundaries, the elevation clips, the school sites, and the street audit matched to the networks.
+- Derived inputs that cannot be downloaded again in the same form: the walking networks, the metropolitan boundaries, the elevation clips, the school sites, and the street audit matched to the networks.
 - Intermediate files and results, on Zenodo, so that every number can be checked without running the code: `Data/access`, `Data/instances`, `Data/validation`, `Results/plans`, `Results/tables`, `Results/figures` and `Results/reports`.
 
 ## Requirements
@@ -73,8 +71,3 @@ The random draws are seeded: notebook 04 with 20201, script 08 with 20260 and sc
 
 Code: MIT (`LICENSE`). Data on Zenodo: see `DATA_LICENSE.md`. The walking networks are derived from OpenStreetMap, © OpenStreetMap contributors, and are available under the Open Database License.
 
-## Citation
-
-Benita, F. (2026). Coordinating school siting and sidewalk investment for walking access in four Mexican metropolitan areas. Submitted to *Computers, Environment and Urban Systems*.
-
-Code and data: Benita, F. (2026). Replication materials. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
