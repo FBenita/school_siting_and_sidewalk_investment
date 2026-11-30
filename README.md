@@ -67,7 +67,3 @@ Scripts 07, 09, 10 and 12 save every solve or scenario under `Results/checkpoint
 
 The random draws are seeded: notebook 04 with 20201, script 08 with 20260 and script 09 with 20261.
 
-## Licences
-
-Code: MIT (`LICENSE`). Data on Zenodo: see `DATA_LICENSE.md`. The walking networks are derived from OpenStreetMap, © OpenStreetMap contributors, and are available under the Open Database License.
-
