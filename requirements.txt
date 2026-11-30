@@ -1,0 +1,7 @@
+# Scripts in scripts/ (Python 3.11). The Colab notebooks install their own packages.
+numpy>=2.0
+pandas>=3.0
+scipy>=1.13
+pyarrow>=15
+matplotlib>=3.8
+gurobipy>=14,<15

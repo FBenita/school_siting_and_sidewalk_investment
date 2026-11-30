@@ -1,0 +1,12 @@
+# Data and results are published on Zenodo, not here. The patterns ignore the contents of Data/ and
+# Results/ rather than the folders, so that data/README.md stays tracked on case-insensitive systems.
+/Data/*
+/Results/*
+!/data/README.md
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
